@@ -1,0 +1,13 @@
+estacao,familia,caracteristica_dominante,caracteristica_secundaria,temperatura,profundidade,intensidade,metais,hex_assinatura
+Primavera Clara,Primavera,Profundidade clara,Subtom quente,Neutro-quente,Clara,Média-brilhante,"Ouro claro, champanhe","#F6C28B,#8CE0C6,#FF8A75,#F7E08B,#5BB8E8,#E87EA1"
+Primavera Quente,Primavera,Subtom quente,Brilho vivo,Quente pura,Média-clara,Brilhante,"Ouro amarelo, cobre claro","#F29B38,#36B37E,#E85D3F,#F4C430,#2A9D8F,#D97236"
+Primavera Brilhante,Primavera,Saturação brilhante,Subtom quente,Neutro-quente,Média,Alta,"Ouro polido, prata brilhante","#FF4F5E,#00C2A8,#FFB800,#3B82F6,#FF7A2F,#9B5DE5"
+Verão Claro,Verão,Profundidade clara,Subtom frio,Neutro-fria,Clara,Suave-média,"Prata acetinada, ouro branco","#A7C7E7,#E5B8C7,#B8DFD8,#C8BFE7,#F2D3B3,#8FAADC"
+Verão Suave,Verão,Saturação suave,Subtom frio,Neutro-fria,Média,Baixa (opaca),"Prata fosca, estanho, rosé suave","#8FA3AD,#B58E97,#7D9D9C,#9E95B2,#A89B8C,#6C809A"
+Verão Frio,Verão,Subtom frio,Suavidade,Fria pura,Média,Suave-média,"Prata, platina, ouro branco","#5B7DB1,#C46D8F,#4E948E,#8869A5,#D291BC,#3B5B8C"
+Outono Suave,Outono,Saturação suave,Subtom quente,Neutro-quente,Média,Baixa (terrosa),"Ouro envelhecido, latão fosco","#B8926A,#8C9A6E,#C27D63,#A68A64,#6F8275,#B5654D"
+Outono Quente,Outono,Subtom quente,Suavidade terrosa,Quente pura,Média-escura,Média,"Ouro antigo, bronze, cobre","#B85627,#5F7A3D,#D48C2E,#8C3B2B,#3A6B5C,#A66321"
+Outono Escuro,Outono,Profundidade escura,Subtom quente,Neutro-quente,Escura,Média-alta,"Ouro escuro, bronze polido","#6E2C1F,#2D4F3E,#9E5B16,#4A3728,#1F5A5A,#7A2034"
+Inverno Escuro,Inverno,Profundidade escura,Subtom frio,Neutro-fria,Escura,Alta,"Prata escura, platina, ouro branco","#1B2A49,#6A0D3A,#0B5345,#3B1C5A,#900C3F,#1F2933"
+Inverno Frio,Inverno,Subtom frio,Brilho frio,Fria pura,Média-escura,Alta,"Prata polida, aço, ouro branco","#1D4ED8,#BE185D,#0F766E,#6D28D9,#DC2626,#0F172A"
+Inverno Brilhante,Inverno,Saturação brilhante,Subtom frio,Neutro-fria,Média-escura,Máxima,"Prata espelhada, platina","#E11D48,#00A8E8,#7C3AED,#10B981,#2563EB,#111827"

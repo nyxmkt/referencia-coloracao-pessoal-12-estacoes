@@ -1,0 +1,6 @@
+dimensao,espaco_cor,escala,uso_colorimetria
+Luminosidade (Profundidade),CIE L*,0 (preto) a 100 (branco),"Diferencia estações Claras (L* alto) de Escuras (L* baixo) e mede o contraste entre pele, cabelo e olhos"
+Eixo Verde-Vermelho,CIE a*,negativo (verde) a positivo (vermelho),Identifica rubor rosado superficial vs. tonalidade oliva na pele sob iluminação neutra
+Eixo Azul-Amarelo (Temperatura),CIE b*,negativo (azul/frio) a positivo (amarelo/quente),Principal indicador de subtom: valores mais altos indicam base dourada/quente; menores indicam base fria/rosada
+Croma (Intensidade),CIE C* = sqrt(a*² + b*²),0 (acinzentado) a >60 (vivo),Separa cartelas Suaves (baixa saturação) de Brilhantes (alta saturação)
+Ângulo de Matiz,"CIE h° = atan2(b*, a*)",0° a 360°,"Classifica a direção cromática da pele, íris e raiz capilar após normalização D65"

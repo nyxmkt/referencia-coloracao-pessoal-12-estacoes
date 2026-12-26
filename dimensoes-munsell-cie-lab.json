@@ -1,0 +1,32 @@
+[
+  {
+    "dimensao": "Luminosidade (Profundidade)",
+    "espaco_cor": "CIE L*",
+    "escala": "0 (preto) a 100 (branco)",
+    "uso_colorimetria": "Diferencia estações Claras (L* alto) de Escuras (L* baixo) e mede o contraste entre pele, cabelo e olhos"
+  },
+  {
+    "dimensao": "Eixo Verde-Vermelho",
+    "espaco_cor": "CIE a*",
+    "escala": "negativo (verde) a positivo (vermelho)",
+    "uso_colorimetria": "Identifica rubor rosado superficial vs. tonalidade oliva na pele sob iluminação neutra"
+  },
+  {
+    "dimensao": "Eixo Azul-Amarelo (Temperatura)",
+    "espaco_cor": "CIE b*",
+    "escala": "negativo (azul/frio) a positivo (amarelo/quente)",
+    "uso_colorimetria": "Principal indicador de subtom: valores mais altos indicam base dourada/quente; menores indicam base fria/rosada"
+  },
+  {
+    "dimensao": "Croma (Intensidade)",
+    "espaco_cor": "CIE C* = sqrt(a*² + b*²)",
+    "escala": "0 (acinzentado) a >60 (vivo)",
+    "uso_colorimetria": "Separa cartelas Suaves (baixa saturação) de Brilhantes (alta saturação)"
+  },
+  {
+    "dimensao": "Ângulo de Matiz",
+    "espaco_cor": "CIE h° = atan2(b*, a*)",
+    "escala": "0° a 360°",
+    "uso_colorimetria": "Classifica a direção cromática da pele, íris e raiz capilar após normalização D65"
+  }
+]

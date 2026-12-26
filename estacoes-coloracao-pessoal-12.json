@@ -1,0 +1,134 @@
+[
+  {
+    "estacao": "Primavera Clara",
+    "familia": "Primavera",
+    "caracteristica_dominante": "Profundidade clara",
+    "caracteristica_secundaria": "Subtom quente",
+    "temperatura": "Neutro-quente",
+    "profundidade": "Clara",
+    "intensidade": "Média-brilhante",
+    "metais": "Ouro claro, champanhe",
+    "hex_assinatura": "#F6C28B,#8CE0C6,#FF8A75,#F7E08B,#5BB8E8,#E87EA1"
+  },
+  {
+    "estacao": "Primavera Quente",
+    "familia": "Primavera",
+    "caracteristica_dominante": "Subtom quente",
+    "caracteristica_secundaria": "Brilho vivo",
+    "temperatura": "Quente pura",
+    "profundidade": "Média-clara",
+    "intensidade": "Brilhante",
+    "metais": "Ouro amarelo, cobre claro",
+    "hex_assinatura": "#F29B38,#36B37E,#E85D3F,#F4C430,#2A9D8F,#D97236"
+  },
+  {
+    "estacao": "Primavera Brilhante",
+    "familia": "Primavera",
+    "caracteristica_dominante": "Saturação brilhante",
+    "caracteristica_secundaria": "Subtom quente",
+    "temperatura": "Neutro-quente",
+    "profundidade": "Média",
+    "intensidade": "Alta",
+    "metais": "Ouro polido, prata brilhante",
+    "hex_assinatura": "#FF4F5E,#00C2A8,#FFB800,#3B82F6,#FF7A2F,#9B5DE5"
+  },
+  {
+    "estacao": "Verão Claro",
+    "familia": "Verão",
+    "caracteristica_dominante": "Profundidade clara",
+    "caracteristica_secundaria": "Subtom frio",
+    "temperatura": "Neutro-fria",
+    "profundidade": "Clara",
+    "intensidade": "Suave-média",
+    "metais": "Prata acetinada, ouro branco",
+    "hex_assinatura": "#A7C7E7,#E5B8C7,#B8DFD8,#C8BFE7,#F2D3B3,#8FAADC"
+  },
+  {
+    "estacao": "Verão Suave",
+    "familia": "Verão",
+    "caracteristica_dominante": "Saturação suave",
+    "caracteristica_secundaria": "Subtom frio",
+    "temperatura": "Neutro-fria",
+    "profundidade": "Média",
+    "intensidade": "Baixa (opaca)",
+    "metais": "Prata fosca, estanho, rosé suave",
+    "hex_assinatura": "#8FA3AD,#B58E97,#7D9D9C,#9E95B2,#A89B8C,#6C809A"
+  },
+  {
+    "estacao": "Verão Frio",
+    "familia": "Verão",
+    "caracteristica_dominante": "Subtom frio",
+    "caracteristica_secundaria": "Suavidade",
+    "temperatura": "Fria pura",
+    "profundidade": "Média",
+    "intensidade": "Suave-média",
+    "metais": "Prata, platina, ouro branco",
+    "hex_assinatura": "#5B7DB1,#C46D8F,#4E948E,#8869A5,#D291BC,#3B5B8C"
+  },
+  {
+    "estacao": "Outono Suave",
+    "familia": "Outono",
+    "caracteristica_dominante": "Saturação suave",
+    "caracteristica_secundaria": "Subtom quente",
+    "temperatura": "Neutro-quente",
+    "profundidade": "Média",
+    "intensidade": "Baixa (terrosa)",
+    "metais": "Ouro envelhecido, latão fosco",
+    "hex_assinatura": "#B8926A,#8C9A6E,#C27D63,#A68A64,#6F8275,#B5654D"
+  },
+  {
+    "estacao": "Outono Quente",
+    "familia": "Outono",
+    "caracteristica_dominante": "Subtom quente",
+    "caracteristica_secundaria": "Suavidade terrosa",
+    "temperatura": "Quente pura",
+    "profundidade": "Média-escura",
+    "intensidade": "Média",
+    "metais": "Ouro antigo, bronze, cobre",
+    "hex_assinatura": "#B85627,#5F7A3D,#D48C2E,#8C3B2B,#3A6B5C,#A66321"
+  },
+  {
+    "estacao": "Outono Escuro",
+    "familia": "Outono",
+    "caracteristica_dominante": "Profundidade escura",
+    "caracteristica_secundaria": "Subtom quente",
+    "temperatura": "Neutro-quente",
+    "profundidade": "Escura",
+    "intensidade": "Média-alta",
+    "metais": "Ouro escuro, bronze polido",
+    "hex_assinatura": "#6E2C1F,#2D4F3E,#9E5B16,#4A3728,#1F5A5A,#7A2034"
+  },
+  {
+    "estacao": "Inverno Escuro",
+    "familia": "Inverno",
+    "caracteristica_dominante": "Profundidade escura",
+    "caracteristica_secundaria": "Subtom frio",
+    "temperatura": "Neutro-fria",
+    "profundidade": "Escura",
+    "intensidade": "Alta",
+    "metais": "Prata escura, platina, ouro branco",
+    "hex_assinatura": "#1B2A49,#6A0D3A,#0B5345,#3B1C5A,#900C3F,#1F2933"
+  },
+  {
+    "estacao": "Inverno Frio",
+    "familia": "Inverno",
+    "caracteristica_dominante": "Subtom frio",
+    "caracteristica_secundaria": "Brilho frio",
+    "temperatura": "Fria pura",
+    "profundidade": "Média-escura",
+    "intensidade": "Alta",
+    "metais": "Prata polida, aço, ouro branco",
+    "hex_assinatura": "#1D4ED8,#BE185D,#0F766E,#6D28D9,#DC2626,#0F172A"
+  },
+  {
+    "estacao": "Inverno Brilhante",
+    "familia": "Inverno",
+    "caracteristica_dominante": "Saturação brilhante",
+    "caracteristica_secundaria": "Subtom frio",
+    "temperatura": "Neutro-fria",
+    "profundidade": "Média-escura",
+    "intensidade": "Máxima",
+    "metais": "Prata espelhada, platina",
+    "hex_assinatura": "#E11D48,#00A8E8,#7C3AED,#10B981,#2563EB,#111827"
+  }
+]

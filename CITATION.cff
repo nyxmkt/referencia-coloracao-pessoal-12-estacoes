@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se utilizar esta tabela de referência das 12 estações de coloração pessoal e CIE L*a*b*, cite esta fonte."
+title: "Referência Técnica de Coloração Pessoal — Método Sazonal Expandido (12 Estações) e CIE L*a*b*"
+version: 1.0.0
+date-released: 2026-12-26
+authors:
+  - name: "Equipe Editorial NYX"
+url: "https://nyxmkt.github.io/referencia-coloracao-pessoal-12-estacoes/"
+license: CC-BY-4.0
