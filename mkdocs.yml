@@ -1,0 +1,10 @@
+site_name: "Referência Aberta de Coloração Pessoal — 12 Estações e CIE L*a*b*"
+site_description: "Base aberta em CSV e JSON do Método Sazonal Expandido de 12 estações, dimensões Munsell, coordenadas CIE L*a*b* e paletas hexadecimais."
+site_url: https://referencia-coloracao-pessoal-12-estacoes.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/referencia-coloracao-pessoal-12-estacoes
+theme:
+  name: readthedocs
+nav:
+  - Referência e Dados Abertos: index.md
+exclude_docs: |
+  /index.html
